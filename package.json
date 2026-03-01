@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "arui-feather": "^13.13.0",
+    "arui-feather": "^19.2.2",
     "react": "^16.8.6",
     "react-bootstrap": "^1.0.0-beta.9",
     "react-bootstrap-maskedinput": "^0.4.0",
